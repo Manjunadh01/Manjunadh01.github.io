@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    color: #f8fafc;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #0f172a, #4f46e5);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    color: #67e8f9;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.95);
+    color: white;
+    padding: 15px 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 12px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #22d3ee;
+}
+
+/* Sections */
+section {
+    padding: 25px;
+    margin: 20px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 15px;
+    color: #1e293b;
+    animation: fadeIn 1s ease-in;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+section h2 {
+    color: #4f46e5;
+    border-left: 5px solid #06b6d4;
+    padding-left: 10px;
+}
+
+/* Cards */
+.card {
+    background: linear-gradient(145deg, #ffffff, #f1f5f9);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    color: #1e293b;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.12);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(79, 70, 229, 0.25);
+    border-color: #22d3ee;
+}
+
+.card h3 {
+    color: #4f46e5;
+}
+
+.card p {
+    color: #475569;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #4f46e5, #06b6d4);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(6, 182, 212, 0.35);
+}
+
+/* Links */
+a {
+    transition: 0.3s;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Selection color */
+::selection {
+    background: #06b6d4;
+    color: white;
+}
